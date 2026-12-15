@@ -1,0 +1,5 @@
+method,fid,kid,nearest_distance
+Real images (one half vs the other),59.0,-0.0003,32.9
+DCGAN,289.0,0.3095,30.6
+WGAN-GP,419.6,0.5267,26.9
+DCGAN + DiffAugment,218.6,0.2131,26.8
